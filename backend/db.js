@@ -4,7 +4,7 @@ const mysql = require('mysql2');
 const db = mysql.createConnection({
   host:     'localhost',
   user:     'root',
-  password: '1909',        // ⚠️ Change to YOUR MySQL password
+  password: '-',        // ⚠️ Change to YOUR MySQL password
   database: 'workforce_pro'
 });
 
